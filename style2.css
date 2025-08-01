@@ -1,0 +1,80 @@
+@font-face {
+    font-family: yekan;
+    src: url("iranyekan web/IRANYekanWebMedium.eot") format('eot'),
+    url("iranyekan web/IRANYekanWebMedium.ttf") format('ttf'),
+    url("iranyekan web/IRANYekanWebMedium.woff") format('woff');
+}
+body{
+        font-family:  yekan;
+}
+*{
+
+}
+.container{
+    background-color: #030228;
+    width: 1389px;
+    height: 672px;
+    margin-right: -8px;
+    margin-top: -8px;
+}
+.login{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin-right: 500px;
+    margin-top: -564px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255,255,255,0.5);
+    backdrop-filter: blur(25px);
+}
+.login_cont{
+    padding: 2rem;
+}
+.img{
+    margin-right: 74px;
+}
+.h1{
+    color: #FF8F00;
+}
+.txt_p1{
+    color: #ffff;
+}
+.input{
+    width: 300px;
+    border-radius: 12px;
+    border: 1px solid #795548;
+    padding: 1rem;
+    outline: none;
+}
+.button{
+    margin-top: 43px;
+    width: 332px;
+    height: 40px;
+    border-radius: 9px;
+    background-color: #0D47A1;
+    font-size: 17px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+.button:hover{
+    box-shadow: 0px 0px 20px 0px #0D47A1;
+}
+.d-gra1{
+    background: linear-gradient(#ffc107,#e91e63);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-right: 470px;
+    margin-top: -98px;
+}
+.d-gra2{
+    background: linear-gradient(#2196f3,#31ff38);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-right: 773px;
+    margin-top: -480px;
+}
